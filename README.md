@@ -15,8 +15,52 @@ A hands-on home lab demonstrating how to deploy Suricata IDS on Kali Linux, enab
 - [Tools and Technologies](#tools-and-technologies)
 - [Implementation](#implementation)
 - [Detection Validation](#detection-validation)
+## Screenshots
+
+## Screenshots
+
+### 1. Suricata Installation Verification
+![Suricata Installation Verification](01-suricata-installation-verification.png)
+
+### 2. Available Suricata Rule Sources
+![Available Suricata Rule Sources](02-available-suricata-rule-sources.png)
+
+### 3. Emerging Threats Ruleset Download
+![Emerging Threats Ruleset Download](03-emerging-threats-rules-download.png)
+
+### 4. Downloaded Suricata Rules Verification
+![Downloaded Suricata Rules](04-downloaded-suricata-rules-verification.png)
+
+### 5. Suricata Rules Configuration
+![Suricata Rules Configuration](05-suricata-rules-configuration.png)
+
+### 6. Suricata Configuration Validation
+![Suricata Configuration Validation](06-suricata-configuration-validation.png)
+
+### 7. Suricata Service Status
+![Suricata Service Running](07-suricata-service-running.png)
+
+### 8. Final Suricata Ruleset Verification
+![Final Suricata Ruleset Verification](08-final-suricata-ruleset-verification.png)
+
+### 9. Wazuh Agent Connection
+![Wazuh Agent Connected](09-wazuh-agent-connected.png)
+
+### 10. Suricata EVE JSON Logging
+![Suricata EVE JSON Logging](10-suricata-eve-json-logging.png)
+
+### 11. Wazuh Agent Suricata Log Configuration
+![Wazuh Suricata Log Configuration](11-wazuh-suricata-log-configuration.png)
+
+### 12. Wazuh Agent Suricata Log Collection
+![Wazuh Agent Log Collection](12-wazuh-agent-suricata-log-collection.png)
+
+### 13. Suricata Alerts in Wazuh Dashboard
+![Suricata Alerts in Wazuh Dashboard](13-suricata-alerts-in-wazuh-dashboard.png)
+
 - [Troubleshooting](#troubleshooting)
 - [Key Results](#key-results)
+- [Screenshots](#screenshots)
 - [Article](#article)
 - [Disclaimer](#disclaimer)
 
