@@ -17,8 +17,6 @@ A hands-on home lab demonstrating how to deploy Suricata IDS on Kali Linux, enab
 - [Detection Validation](#detection-validation)
 ## Screenshots
 
-## Screenshots
-
 ### 1. Suricata Installation Verification
 ![Suricata Installation Verification](01-suricata-installation-verification.png)
 
